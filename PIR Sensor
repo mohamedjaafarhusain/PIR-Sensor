@@ -1,0 +1,15 @@
+int led = 2;
+int sensor = 14;
+
+void setup() {
+  pinMode(led, OUTPUT);
+  pinMode(sensor, INPUT);
+}
+
+void loop() {
+  if (digitalRead(sensor) == HIGH) {
+    digitalWrite(led, HIGH); // تشغيل عند الحركة
+  } else {
+    digitalWrite(led, LOW);
+  }
+}
